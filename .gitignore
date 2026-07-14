@@ -1,0 +1,29 @@
+# Android
+*.iml
+.gradle/
+local.properties
+android/.idea/
+android/app/build/
+android/build/
+android/captures/
+android/app/google-services.json
+*.apk
+*.aab
+
+# iOS
+ios/.build/
+ios/**/.build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Env
+.env
+*.env.local
+
+# OS
+.DS_Store
+Thumbs.db
